@@ -1,0 +1,16 @@
+{
+  "name": "qmd-admin",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch server/index.ts",
+    "start": "bun run server/index.ts",
+    "build:web": "cd web && bun run build",
+    "postinstall": "true"
+  },
+  "dependencies": {
+    "@tobilu/qmd": "^2.9.0",
+    "hono": "^4.6.0"
+  }
+}
